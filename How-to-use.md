@@ -7,8 +7,8 @@ To use:
 - [Install panel](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki/Installation)
 - Import [template dashboard](https://github.com/CorpGlory/grafana-data-exporter-panel/blob/master/examples/dashboard.json) (http://<YOUR_GRAFANA_URL>/dashboard/import)
 - Add metric to any panel (for example, the one with `Data` title)
-- Choose it in exporter panel
+- Choose it in Exporter panel
 - Click `Export`
 - Choose timerange
 - Click `Add task`
-- Refresh dashboard to get actual progress in panel with `Progress` title
+- Refresh dashboard to get actual progress in Progress panel
