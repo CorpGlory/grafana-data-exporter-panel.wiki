@@ -5,7 +5,7 @@ Prerequisites:
 
 To use:
 - [Install panel](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki/Installation)
-- Import [template dashboard](https://github.com/CorpGlory/grafana-data-exporter-panel/blob/master/examples/dashboard.json)
+- Import [template dashboard](https://github.com/CorpGlory/grafana-data-exporter-panel/blob/master/examples/dashboard.json) (http://<YOUR_GRAFANA_URL>/dashboard/import)
 - Add metric to any panel (for example, the one with `Data` title)
 - Choose it in exporter panel
 - Click `Export`
