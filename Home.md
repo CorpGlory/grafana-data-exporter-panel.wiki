@@ -7,6 +7,7 @@ Prerequisites:
 
 To use:
 - [Install panel](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki/Installation-from-source)
+- Configure [Simple JSON datasource](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki/Simple-JSON-Datasource-config)
 - Import [template dashboard](https://github.com/CorpGlory/grafana-data-exporter-panel/blob/master/examples/dashboard.json) (http://<YOUR_GRAFANA_URL>/dashboard/import)
 - Add metric to any panel (for example, the one with `Data` title)
 - Choose it in Exporter panel
