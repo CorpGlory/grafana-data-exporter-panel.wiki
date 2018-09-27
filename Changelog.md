@@ -1,3 +1,17 @@
+### [0.3.3] - 2018-09-27
+#### Added
+- Default values in datepicker [#6](https://github.com/CorpGlory/grafana-data-exporter-panel/issues/6)
+- Template dashboard [#12](https://github.com/CorpGlory/grafana-data-exporter-panel/issues/12)
+
+#### Changed
+- Open calendars by default [#1](https://github.com/CorpGlory/grafana-data-exporter-panel/issues/1)
+- Allow various backend URL input [#2](https://github.com/CorpGlory/grafana-data-exporter-panel/issues/2)
+- Rendered fields [#5](https://github.com/CorpGlory/grafana-data-exporter-panel/issues/5)
+- Export only from metric panels [#15](https://github.com/CorpGlory/grafana-data-exporter-panel/issues/15)
+
+#### Fixed
+- Multiple datasources in dashboard are not supported [#4](https://github.com/CorpGlory/grafana-data-exporter-panel/issues/4)
+
 ### [0.3.2] - 2018-05-14
 #### Added
 - Show confirmation modal on task delete.
