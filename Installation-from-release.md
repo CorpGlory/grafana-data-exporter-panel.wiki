@@ -1,7 +1,7 @@
-Prerequisites: 
+## Prerequisites
 - [Grafana 5.0 or higher](https://grafana.com/grafana/download)
 
-Installation:
+## Installation
 - ```cd $GRAFANA_PATH/data/plugins/```
 
 - ```wget https://github.com/CorpGlory/grafana-data-exporter-panel/releases/download/0.3.3/grafana-data-exporter-panel-0.3.3.tar.gz```
