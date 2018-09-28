@@ -2,8 +2,6 @@
 
 Prerequisites:
 - [Grafana 5.0 or higher](https://grafana.com/grafana/download)
-- [simple-json-datasource](https://github.com/grafana/simple-json-datasource)
-- [grafana-data-exporter](https://github.com/CorpGlory/grafana-data-exporter)
 
 To use:
 - [simple-json-datasource](https://github.com/grafana/simple-json-datasource)
