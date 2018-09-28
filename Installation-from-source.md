@@ -1,3 +1,6 @@
+Prerequisites:
+- [nodejs](https://nodejs.org/en/download/) >= 6.14
+
 **Note, that <GRAFANA_PATH>/data/plugins directory will NOT be present until grafana-server was started at least once!**
 
 **Also possible to create directory manually by typing:**
