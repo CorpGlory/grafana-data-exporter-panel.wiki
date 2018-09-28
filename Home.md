@@ -4,14 +4,14 @@ Prerequisites:
 - [Grafana 5.0 or higher](https://grafana.com/grafana/download)
 
 To use:
-- [simple-json-datasource](https://github.com/grafana/simple-json-datasource)
-- [grafana-data-exporter](https://github.com/CorpGlory/grafana-data-exporter)
-- [Install panel](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki/Installation-from-release)
-- Configure [Simple JSON datasource](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki/Simple-JSON-Datasource-config)
-- Import [template dashboard](https://github.com/CorpGlory/grafana-data-exporter-panel/blob/master/examples/dashboard.json) at `http://<YOUR_GRAFANA_URL>/dashboard/import`
-- Add metric to any panel (for example, the one with `Data` title)
+- Install [simple-json-datasource](https://github.com/grafana/simple-json-datasource) for progress tracking.
+- Install [grafana-data-exporter](https://github.com/CorpGlory/grafana-data-exporter) for fetching data from Grafana datasources.
+- Install [panel](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki/Installation-from-release) for exporting metrics from dashboard.
+- Configure [Simple JSON datasource](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki/Simple-JSON-Datasource-config).
+- Import [template dashboard](https://github.com/CorpGlory/grafana-data-exporter-panel/blob/master/examples/dashboard.json) at `http://<YOUR_GRAFANA_URL>/dashboard/import`.
+- Add metric to any panel (for example, the one with `Data` title).
 
-![addmetric](https://user-images.githubusercontent.com/22073083/46201134-18f4d800-c31c-11e8-827d-2c179594084d.PNG)
+![addmetric](https://user-images.githubusercontent.com/22073083/46212174-fffd1e80-c33d-11e8-8eca-5623f7d86402.PNG)
 
 - Choose it in Exporter panel
 
@@ -24,6 +24,6 @@ To use:
 
 - Click `Add task`
 
-![taskadded](https://user-images.githubusercontent.com/22073083/46201220-37f36a00-c31c-11e8-8d5f-25c7d6dfc945.PNG)
+![image](https://user-images.githubusercontent.com/22073083/46212248-2e7af980-c33e-11e8-983b-cd3e37e2500d.png)
 
 - Refresh dashboard to get actual progress in Progress panel
