@@ -6,6 +6,8 @@ Prerequisites:
 - [grafana-data-exporter](https://github.com/CorpGlory/grafana-data-exporter)
 
 To use:
+- [simple-json-datasource](https://github.com/grafana/simple-json-datasource)
+- [grafana-data-exporter](https://github.com/CorpGlory/grafana-data-exporter)
 - [Install panel](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki/Installation-from-release)
 - Configure [Simple JSON datasource](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki/Simple-JSON-Datasource-config)
 - Import [template dashboard](https://github.com/CorpGlory/grafana-data-exporter-panel/blob/master/examples/dashboard.json) at `http://<YOUR_GRAFANA_URL>/dashboard/import`
