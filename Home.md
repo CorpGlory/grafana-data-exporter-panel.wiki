@@ -1,12 +1,14 @@
 # Getting started
 
-Prerequisites:
+## Prerequisites
 - [Grafana 5.0 or higher](https://grafana.com/grafana/download)
 
-To use:
+## Installation
 - Install [simple-json-datasource](https://github.com/grafana/simple-json-datasource) for progress tracking.
 - Install [grafana-data-exporter](https://github.com/CorpGlory/grafana-data-exporter) for fetching data from Grafana datasources.
 - Install [panel](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki/Installation-from-release) for exporting metrics from dashboard.
+
+## Usage
 - Configure [Simple JSON datasource](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki/Simple-JSON-Datasource-config).
 - Import [template dashboard](https://github.com/CorpGlory/grafana-data-exporter-panel/blob/master/examples/dashboard.json) at `http://<YOUR_GRAFANA_URL>/dashboard/import`.
 - Add metric to any panel (for example, the one with `Data` title).
