@@ -3,6 +3,9 @@
 3. Enter datasource name
 4. Select `SimpleJson` as type
 5. Set `http://<BACKEND_URL>/datasource` as url
-6. Click `Save & Test`
 
+![SimpleJson Datasource config](https://user-images.githubusercontent.com/22073083/46200594-adf6d180-c31a-11e8-86f9-d22aafddcc9b.png)
+
+
+6. Click `Save & Test`
 You would see `Data source is working` message if you've done everything right
