@@ -4,7 +4,7 @@
 - [Grafana 5.0 or higher](https://grafana.com/grafana/download)
 
 ## Installation
-- Install [simple-json-datasource](https://github.com/grafana/simple-json-datasource) for progress tracking.
+- Install [simple-json-datasource](https://github.com/grafana/simple-json-datasource#installation) for progress tracking.
 - Install [grafana-data-exporter](https://github.com/CorpGlory/grafana-data-exporter) for fetching data from Grafana datasources.
 - Install [panel](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki/Installation-from-release) for exporting metrics from dashboard.
 
