@@ -35,7 +35,7 @@ npm install
 npm run build
 ```
 
-- Restart grafana-server
+- Restart grafana-server (if it is running)
   - For grafana installed via Standalone Linux Binaries:
     - Stop any running instances of grafana-server
     - Start grafana-server by:
