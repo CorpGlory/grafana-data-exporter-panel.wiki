@@ -8,7 +8,7 @@
 
 - ```tar -zxvf grafana-data-exporter-panel-0.3.3.tar.gz```
 
-- Restart grafana-server
+- Restart grafana-server (if it is running)
   - For grafana installed via Standalone Linux Binaries:
     - Stop any running instances of grafana-server
     - Start grafana-server by:
