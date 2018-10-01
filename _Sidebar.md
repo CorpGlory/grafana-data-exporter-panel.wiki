@@ -1,7 +1,7 @@
 [Getting Started](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki)
 
 ### Installation
-* [Standalone Linux Binaries](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki/Ubuntu-&-Debian)
+* [Installation on Linux](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki/Installation-on-Linux)
 
 ### Development
 * [Installation from source](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki/Installation-from-source)
