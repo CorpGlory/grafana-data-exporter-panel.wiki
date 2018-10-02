@@ -1,4 +1,4 @@
-### [0.3.4] - 2018-10-02
+### [0.3.4] - Not released yet
 #### Added
 - Logo [#18](https://github.com/CorpGlory/grafana-data-exporter-panel/issues/18)
 
