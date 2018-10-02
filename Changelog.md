@@ -1,3 +1,14 @@
+### [0.3.4] - 2018-10-02
+#### Added
+- Logo [#18](https://github.com/CorpGlory/grafana-data-exporter-panel/issues/18)
+
+#### Changed
+- Inherit from PanelCtrl instead of MetricPanelCtrl [#16](https://github.com/CorpGlory/grafana-data-exporter-panel/issues/16)
+
+#### Fixed
+- Export window unresponsive size [#8](https://github.com/CorpGlory/grafana-data-exporter-panel/issues/8)
+
+
 ### [0.3.3] - 2018-09-27
 #### Added
 - Default values in datepicker [#6](https://github.com/CorpGlory/grafana-data-exporter-panel/issues/6)
