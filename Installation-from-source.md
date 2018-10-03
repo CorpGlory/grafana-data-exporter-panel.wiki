@@ -10,7 +10,7 @@
 mkdir -p data/plugins
 ```
 
-- Navigate to /plugins directory in <GRAFANA_PATH>/data/plugins
+- Navigate to `<GRAFANA_PATH>/data/plugins`
 ```
 cd $GRAFANA_PATH/data/plugins
 ```
@@ -20,7 +20,7 @@ cd $GRAFANA_PATH/data/plugins
 git clone https://github.com/CorpGlory/grafana-data-exporter-panel.git
 ```
 
-- Navigate to grafana-data-exporter-panel directory
+- Navigate to `grafana-data-exporter-panel` directory
 ```
 cd $GRAFANA_PATH/data/plugins/grafana-data-exporter-panel
 ```
@@ -36,9 +36,9 @@ npm run build
 ```
 
 - Restart grafana-server (if it is running)
-  - For grafana installed via Standalone Linux Binaries:
+  - For Grafana installed via Standalone Linux Binaries:
     - Stop any running instances of grafana-server
     - Start grafana-server by:
       ```$GRAFANA_PATH/bin/grafana-server```
-  - For grafana installed via Package Manager:
+  - For Grafana installed via Package Manager:
     - type in ```systemctl restart grafana-server```
