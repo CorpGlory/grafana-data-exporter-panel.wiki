@@ -1,6 +1,3 @@
-## Prerequisites
-- [Grafana 5.0 or higher](https://grafana.com/grafana/download)
-
 ## Installation
 - ```cd $GRAFANA_PATH/data/plugins/```
 
