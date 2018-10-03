@@ -1,5 +1,6 @@
-### [0.3.4] - Not released yet
+### [0.3.4] - 2018-10-03
 #### Added
+- Show datasource type [#17](https://github.com/CorpGlory/grafana-data-exporter-panel/issues/17)
 - Logo [#18](https://github.com/CorpGlory/grafana-data-exporter-panel/issues/18)
 
 #### Changed
