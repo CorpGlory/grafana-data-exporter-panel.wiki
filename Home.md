@@ -28,3 +28,5 @@
 ![image](https://user-images.githubusercontent.com/22073083/46212248-2e7af980-c33e-11e8-983b-cd3e37e2500d.png)
 
 - Refresh dashboard to get actual progress in Progress panel
+
+![image](https://user-images.githubusercontent.com/1989898/46412294-c99d1600-c726-11e8-8333-8bb7a13851d8.png)
