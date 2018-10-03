@@ -7,10 +7,9 @@
 - Install [simple-json-datasource](https://github.com/grafana/simple-json-datasource#installation) for progress tracking.
 - Install [grafana-data-exporter](https://github.com/CorpGlory/grafana-data-exporter) for fetching data from Grafana datasources.
 - Install [panel](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki/Installation-on-Linux) for exporting metrics from dashboard.
+- Import [template dashboard](https://github.com/CorpGlory/grafana-data-exporter-panel/blob/master/examples/dashboard.json) at `http://<YOUR_GRAFANA_URL>/dashboard/import`.
 
 ## Usage
-- Configure [Simple JSON datasource](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki/Simple-JSON-Datasource-config).
-- Import [template dashboard](https://github.com/CorpGlory/grafana-data-exporter-panel/blob/master/examples/dashboard.json) at `http://<YOUR_GRAFANA_URL>/dashboard/import`.
 - Add metric to any panel (for example, the one with `Data` title).
 
 ![addmetric](https://user-images.githubusercontent.com/22073083/46212174-fffd1e80-c33d-11e8-8eca-5623f7d86402.PNG)
