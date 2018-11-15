@@ -8,4 +8,5 @@
 
 
 6. Click `Save & Test`
-You would see `Data source is working` message if you've done everything right
+
+You should see `Data source is working` message.
