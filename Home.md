@@ -4,7 +4,7 @@
 - [Grafana 5.0 or higher](https://grafana.com/grafana/download)
 
 ## Installation
-- [grafana-data-exporter](https://github.com/CorpGlory/grafana-data-exporter) for fetching data from Grafana datasources. (required)
+- [grafana-data-exporter](https://github.com/CorpGlory/grafana-data-exporter) for fetching data from Grafana datasources.
 - [simple-json-datasource](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki/Simple-JSON-Datasource-config) for progress tracking.
 - [grafana-data-exporter-panel](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki/Installation-on-Linux) for exporting metrics from dashboard.
 - Import [template dashboard](https://github.com/CorpGlory/grafana-data-exporter-panel/blob/master/examples/dashboard.json) at `http://<YOUR_GRAFANA_URL>/dashboard/import`.
