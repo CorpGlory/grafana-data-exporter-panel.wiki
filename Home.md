@@ -19,7 +19,7 @@
 ![choosedb](https://user-images.githubusercontent.com/22073083/46201158-2611c700-c31c-11e8-8a87-6556e5779ac4.PNG)
 
 - Click `Export`
-- Choose timerange
+- Select timerange
 
 ![choosedate](https://user-images.githubusercontent.com/22073083/46201199-2f9b2f00-c31c-11e8-8ce4-ccfafb2fdf00.PNG)
 
