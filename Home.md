@@ -7,7 +7,7 @@
 - [grafana-data-exporter](https://github.com/CorpGlory/grafana-data-exporter) for fetching data from Grafana datasources.
 - [simple-json-datasource](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki/Simple-JSON-Datasource-config) for progress tracking.
 - [grafana-data-exporter-panel](https://github.com/CorpGlory/grafana-data-exporter-panel/wiki/Installation-on-Linux) for exporting metrics from dashboard.
-- Import [exporting dashboard template](https://github.com/CorpGlory/grafana-data-exporter-panel/blob/master/examples/dashboard.json) at `http://<YOUR_GRAFANA_URL>/dashboard/import`.
+- visit `http://<YOUR_GRAFANA_URL>/dashboard/import` to import [dashboard template](https://github.com/CorpGlory/grafana-data-exporter-panel/blob/master/examples/dashboard.json).
 
 ## Usage
 - Add metric to any panel (for example, the one with `Data` title).
