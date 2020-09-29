@@ -4,9 +4,9 @@
 ## Installation
 - ```cd $GRAFANA_PATH/data/plugins/```
 
-- ```wget https://github.com/CorpGlory/grafana-data-exporter-panel/releases/download/0.3.6/grafana-data-exporter-panel-0.3.6.tar.gz```
+- ```wget https://github.com/CorpGlory/grafana-data-exporter-panel/releases/download/0.3.6/grafana-data-exporter-panel-0.4.0.tar.gz```
 
-- ```tar -zxvf grafana-data-exporter-panel-0.3.6.tar.gz```
+- ```tar -zxvf grafana-data-exporter-panel-0.4.0.tar.gz```
 
 - Restart grafana-server (if it is running)
   - For grafana installed via Standalone Linux Binaries:
