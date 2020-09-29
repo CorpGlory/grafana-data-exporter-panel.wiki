@@ -1,7 +1,7 @@
 # Getting started
 
 ## Prerequisites
-- [Grafana 5.0 or higher](https://grafana.com/grafana/download)
+- [Grafana 6.2.0 or higher](https://grafana.com/grafana/download)
 
 ## Installation
 - [grafana-data-exporter](https://github.com/CorpGlory/grafana-data-exporter) for fetching data from Grafana datasources.
