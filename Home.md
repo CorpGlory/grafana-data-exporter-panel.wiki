@@ -10,6 +10,9 @@
 4. Import [exporter dashboard template](https://github.com/CorpGlory/grafana-data-exporter-panel/blob/master/examples/dashboard.json) on `http://<YOUR_GRAFANA_URL>/dashboard/import` page.
 
 ## Usage
+- Set `BACKEND_URL` dashboard variable to your `grafana-data-exporer` server URL (e.g. `http://localhost:8000`) and press Enter to apply
+![image](https://user-images.githubusercontent.com/1989898/94590235-0c027a80-028f-11eb-8a6d-639af80a0338.png)
+
 - Add metric to any panel (for example, the one with `Data` title).
 
 ![addmetric](https://user-images.githubusercontent.com/22073083/46212174-fffd1e80-c33d-11e8-8eca-5623f7d86402.PNG)
